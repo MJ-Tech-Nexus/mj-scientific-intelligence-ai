@@ -1,0 +1,19 @@
+{
+  "name": "mj-scientific-intelligence-ai",
+  "description": "MJ Scientific Intelligence AI: 100 skills and 17 agent definitions for scientific instrumentation businesses (analysis and drafts only).",
+  "owner": {
+    "name": "Manikandan J"
+  },
+  "plugins": [
+    {
+      "name": "mj-scientific-intelligence-ai",
+      "source": "./",
+      "description": "100 scientific instrumentation and enterprise business skills with 17 agents (analysis and drafts only).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Manikandan J"
+      },
+      "license": "MIT"
+    }
+  ]
+}

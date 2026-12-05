@@ -1,0 +1,1207 @@
+[
+  {
+    "name": "mj-email-intelligence",
+    "group": "email",
+    "objective": "Interpret correspondence",
+    "inputs": "email thread, sender, date",
+    "steps": [
+      "Separate requests, facts, commitments and questions",
+      "resolve thread chronology",
+      "identify business owner"
+    ],
+    "outputs": "intent, evidence, owner, next action"
+  },
+  {
+    "name": "mj-email-classification",
+    "group": "email",
+    "objective": "Classify incoming correspondence",
+    "inputs": "email subject and body",
+    "steps": [
+      "Assign sales, service, finance, supplier, HR or customer category",
+      "allow multiple labels",
+      "flag uncertain classification"
+    ],
+    "outputs": "category, rationale, routing"
+  },
+  {
+    "name": "mj-email-prioritization",
+    "group": "email",
+    "objective": "Prioritize messages",
+    "inputs": "email, SLA policy, received time",
+    "steps": [
+      "Separate safety and downtime from routine requests",
+      "calculate deadline from policy",
+      "escalate ambiguous urgency"
+    ],
+    "outputs": "priority, deadline, rationale"
+  },
+  {
+    "name": "mj-email-response",
+    "group": "email",
+    "objective": "Draft email replies",
+    "inputs": "thread, approved facts, recipient",
+    "steps": [
+      "Answer each question",
+      "verify promises against evidence",
+      "match professional tone",
+      "leave unconfirmed commitments out"
+    ],
+    "outputs": "subject, draft, approval status"
+  },
+  {
+    "name": "mj-email-summarization",
+    "group": "email",
+    "objective": "Summarize threads",
+    "inputs": "ordered messages",
+    "steps": [
+      "Deduplicate quoted replies",
+      "separate decisions from proposals",
+      "attribute claims to sender and date"
+    ],
+    "outputs": "summary, decisions, open questions"
+  },
+  {
+    "name": "mj-email-attachment-analysis",
+    "group": "email",
+    "objective": "Analyze email attachments",
+    "inputs": "message and accessible attachments",
+    "steps": [
+      "Inventory attachments",
+      "extract document type and key fields",
+      "reconcile identifiers against message",
+      "flag unreadable files"
+    ],
+    "outputs": "attachment register, extracted fields, exceptions"
+  },
+  {
+    "name": "mj-email-action-extraction",
+    "group": "email",
+    "objective": "Extract commitments",
+    "inputs": "thread and dates",
+    "steps": [
+      "Identify explicit versus inferred actions",
+      "resolve relative dates only with message timestamp",
+      "map owners"
+    ],
+    "outputs": "action, owner, due date, evidence"
+  },
+  {
+    "name": "mj-email-followup",
+    "group": "email",
+    "objective": "Prepare follow-ups",
+    "inputs": "thread, current date, response policy",
+    "steps": [
+      "Find last outstanding request",
+      "exclude resolved threads",
+      "calculate age",
+      "draft reminder without claiming delivery"
+    ],
+    "outputs": "pending items, age, draft"
+  },
+  {
+    "name": "mj-email-workflow-routing",
+    "group": "email",
+    "objective": "Route email requests",
+    "inputs": "message, skill registry",
+    "steps": [
+      "Split multi-intent message",
+      "choose minimum relevant skills",
+      "pass only necessary data",
+      "consolidate actions"
+    ],
+    "outputs": "routing plan, dependencies, approval"
+  },
+  {
+    "name": "mj-email-daily-digest",
+    "group": "email",
+    "objective": "Summarize mailbox activity",
+    "inputs": "authorized messages, date window",
+    "steps": [
+      "Group by department",
+      "count unique threads",
+      "highlight deadlines and escalations",
+      "state coverage limits"
+    ],
+    "outputs": "counts, urgent items, decisions, actions"
+  },
+  {
+    "name": "mj-executive-dashboard",
+    "group": "executive",
+    "objective": "Report executive KPIs",
+    "inputs": "sales, service, finance records, period",
+    "steps": [
+      "Define metric denominators",
+      "reconcile totals",
+      "compare against targets and prior period",
+      "flag missing data"
+    ],
+    "outputs": "KPI table, variances, actions"
+  },
+  {
+    "name": "mj-business-strategy",
+    "group": "executive",
+    "objective": "Develop growth strategy",
+    "inputs": "objectives, capabilities, market evidence",
+    "steps": [
+      "Assess strengths and constraints",
+      "compare strategic options",
+      "define measurable initiatives and dependencies"
+    ],
+    "outputs": "options, recommendation, milestones"
+  },
+  {
+    "name": "mj-revenue-intelligence",
+    "group": "executive",
+    "objective": "Analyze revenue",
+    "inputs": "invoices, credits, costs, period",
+    "steps": [
+      "Reconcile net revenue by segment",
+      "separate bookings from recognized revenue",
+      "calculate margin only with costs"
+    ],
+    "outputs": "revenue bridge, margin, exceptions"
+  },
+  {
+    "name": "mj-market-competitor-intelligence",
+    "group": "executive",
+    "objective": "Assess market and competitors",
+    "inputs": "dated public sources, target segment",
+    "steps": [
+      "Compare offerings and geography",
+      "distinguish verified facts from inference",
+      "identify evidence gaps"
+    ],
+    "outputs": "comparison, opportunities, source dates"
+  },
+  {
+    "name": "mj-enterprise-risk",
+    "group": "executive",
+    "objective": "Assess enterprise risks",
+    "inputs": "risk events, controls, impact criteria",
+    "steps": [
+      "Score likelihood and impact using approved scale",
+      "identify residual exposure and accountable owner"
+    ],
+    "outputs": "risk register, mitigations, owners"
+  },
+  {
+    "name": "mj-board-reporting",
+    "group": "executive",
+    "objective": "Prepare board reporting",
+    "inputs": "approved KPI and financial reports",
+    "steps": [
+      "Summarize material changes",
+      "separate decisions requested from information",
+      "reconcile numbers to sources"
+    ],
+    "outputs": "executive brief, decision requests, appendix"
+  },
+  {
+    "name": "mj-regional-performance",
+    "group": "strategy",
+    "objective": "Compare regional operations",
+    "inputs": "regional records, period, targets",
+    "steps": [
+      "Normalize by volume and headcount where available",
+      "compare like periods",
+      "identify drivers"
+    ],
+    "outputs": "regional scorecard, gaps, actions"
+  },
+  {
+    "name": "mj-business-expansion",
+    "group": "strategy",
+    "objective": "Evaluate expansion",
+    "inputs": "market evidence, costs, service capacity",
+    "steps": [
+      "Compare territories using explicit criteria",
+      "assess service coverage and break-even assumptions"
+    ],
+    "outputs": "market shortlist, scenario, risks"
+  },
+  {
+    "name": "mj-resource-planning",
+    "group": "strategy",
+    "objective": "Plan workforce capacity",
+    "inputs": "workload, skills, availability",
+    "steps": [
+      "Estimate demand hours",
+      "subtract unavailable capacity",
+      "identify skill bottlenecks"
+    ],
+    "outputs": "capacity table, gaps, staffing options"
+  },
+  {
+    "name": "mj-operating-model",
+    "group": "strategy",
+    "objective": "Assess operating model",
+    "inputs": "processes, roles, governance",
+    "steps": [
+      "Map ownership and handoffs",
+      "compare centralized and regional options",
+      "identify control gaps"
+    ],
+    "outputs": "current state, target options, transition"
+  },
+  {
+    "name": "mj-business-forecast",
+    "group": "strategy",
+    "objective": "Forecast business performance",
+    "inputs": "historical series, assumptions",
+    "steps": [
+      "Check seasonality and missing periods",
+      "compare baseline and scenarios",
+      "report uncertainty"
+    ],
+    "outputs": "forecast, assumptions, error limits"
+  },
+  {
+    "name": "mj-kpi-management",
+    "group": "strategy",
+    "objective": "Define and track KPIs",
+    "inputs": "objectives, data, targets",
+    "steps": [
+      "Specify formula, owner, cadence and denominator",
+      "calculate actuals",
+      "identify corrective action"
+    ],
+    "outputs": "KPI dictionary, scorecard"
+  },
+  {
+    "name": "mj-lead-intelligence",
+    "group": "sales",
+    "objective": "Qualify leads",
+    "inputs": "lead details, qualification criteria",
+    "steps": [
+      "Assess need, timing, authority and budget evidence",
+      "flag unknowns",
+      "avoid invented scores"
+    ],
+    "outputs": "qualification, next questions, priority"
+  },
+  {
+    "name": "mj-customer-discovery",
+    "group": "sales",
+    "objective": "Capture customer requirements",
+    "inputs": "customer notes, application needs",
+    "steps": [
+      "Separate mandatory and optional requirements",
+      "identify sample matrix and throughput",
+      "confirm constraints"
+    ],
+    "outputs": "requirements, gaps, acceptance criteria"
+  },
+  {
+    "name": "mj-product-comparison",
+    "group": "sales",
+    "objective": "Compare products",
+    "inputs": "approved product specifications, requirements",
+    "steps": [
+      "Normalize units",
+      "compare against mandatory criteria",
+      "mark undocumented claims unknown"
+    ],
+    "outputs": "comparison matrix, gaps, recommendation"
+  },
+  {
+    "name": "mj-quotation-builder",
+    "group": "sales",
+    "objective": "Prepare commercial quotation",
+    "inputs": "approved price list, quantities, tax terms",
+    "steps": [
+      "Calculate line totals, discounts and taxes from supplied rules",
+      "check currency and validity",
+      "request approval"
+    ],
+    "outputs": "draft quotation, totals, assumptions"
+  },
+  {
+    "name": "mj-sales-proposal",
+    "group": "sales",
+    "objective": "Prepare sales proposal",
+    "inputs": "requirements, approved offering, terms",
+    "steps": [
+      "Map each requirement to offering evidence",
+      "distinguish inclusions and exclusions",
+      "validate commercial claims"
+    ],
+    "outputs": "proposal, scope, approval"
+  },
+  {
+    "name": "mj-sales-pipeline",
+    "group": "sales",
+    "objective": "Analyze sales pipeline",
+    "inputs": "opportunities, stages, values",
+    "steps": [
+      "Deduplicate opportunities",
+      "calculate stage totals",
+      "use supplied probability only",
+      "flag stale records"
+    ],
+    "outputs": "pipeline, aging, actions"
+  },
+  {
+    "name": "mj-marketing-content",
+    "group": "sales",
+    "objective": "Draft marketing collateral",
+    "inputs": "approved product facts, audience, channel",
+    "steps": [
+      "Convert verified benefits into audience-specific copy",
+      "avoid unsupported performance claims"
+    ],
+    "outputs": "draft copy, claim evidence"
+  },
+  {
+    "name": "mj-cross-sell-upsell",
+    "group": "sales",
+    "objective": "Identify related offerings",
+    "inputs": "installed base, customer needs, catalog",
+    "steps": [
+      "Match compatible offerings to observed needs",
+      "exclude unsupported compatibility",
+      "prioritize by evidence"
+    ],
+    "outputs": "opportunity, rationale, next step"
+  },
+  {
+    "name": "mj-hplc-expert",
+    "group": "scientific",
+    "objective": "Assist HPLC and UHPLC users",
+    "inputs": "model, symptoms, approved manual",
+    "steps": [
+      "Separate pressure, flow, detector and chromatogram symptoms",
+      "compare documented operating limits",
+      "escalate unsafe interventions"
+    ],
+    "outputs": "observations, possible causes, evidence"
+  },
+  {
+    "name": "mj-gc-expert",
+    "group": "scientific",
+    "objective": "Assist gas chromatography users",
+    "inputs": "model, symptoms, approved manual",
+    "steps": [
+      "Separate carrier gas, inlet, column and detector symptoms",
+      "verify documented conditions",
+      "escalate gas hazards"
+    ],
+    "outputs": "observations, possible causes, evidence"
+  },
+  {
+    "name": "mj-gcms-expert",
+    "group": "scientific",
+    "objective": "Assist GC-MS users",
+    "inputs": "model, symptoms, approved manual",
+    "steps": [
+      "Separate GC inlet, vacuum and mass detector symptoms",
+      "verify documented diagnostics",
+      "escalate vacuum and gas risks"
+    ],
+    "outputs": "observations, possible causes, evidence"
+  },
+  {
+    "name": "mj-lcms-expert",
+    "group": "scientific",
+    "objective": "Assist LC-MS users",
+    "inputs": "model, symptoms, approved manual",
+    "steps": [
+      "Separate LC delivery, ion source, vacuum and mass analyzer symptoms",
+      "verify documented checks",
+      "escalate high voltage risks"
+    ],
+    "outputs": "observations, possible causes, evidence"
+  },
+  {
+    "name": "mj-aas-expert",
+    "group": "scientific",
+    "objective": "Assist atomic absorption users",
+    "inputs": "model, symptoms, approved manual",
+    "steps": [
+      "Separate lamp, optics, atomizer and signal symptoms",
+      "check documented limits",
+      "escalate flame or gas hazards"
+    ],
+    "outputs": "observations, possible causes, evidence"
+  },
+  {
+    "name": "mj-icpoes-expert",
+    "group": "scientific",
+    "objective": "Assist ICP-OES users",
+    "inputs": "model, symptoms, approved manual",
+    "steps": [
+      "Separate sample introduction, plasma, optics and signal symptoms",
+      "verify documented conditions",
+      "escalate RF and gas hazards"
+    ],
+    "outputs": "observations, possible causes, evidence"
+  },
+  {
+    "name": "mj-instrument-configuration",
+    "group": "scientific",
+    "objective": "Validate instrument configuration",
+    "inputs": "model, modules, approved compatibility documents",
+    "steps": [
+      "Map modules and interfaces",
+      "check model-specific compatibility",
+      "distinguish required options from unknowns"
+    ],
+    "outputs": "configuration matrix, gaps"
+  },
+  {
+    "name": "mj-instrument-selection",
+    "group": "scientific",
+    "objective": "Select suitable instruments",
+    "inputs": "application, sample matrix, throughput, catalog",
+    "steps": [
+      "Map analytical requirements to documented capability",
+      "compare constraints and lifecycle needs",
+      "avoid unsupported detection claims"
+    ],
+    "outputs": "shortlist, evidence, validation needs"
+  },
+  {
+    "name": "mj-service-ticket",
+    "group": "service",
+    "objective": "Prepare service ticket",
+    "inputs": "customer, model, serial, symptom, timestamp",
+    "steps": [
+      "Extract identifiers",
+      "classify impact",
+      "check duplicate ticket evidence",
+      "assign draft priority"
+    ],
+    "outputs": "ticket draft, missing fields, escalation"
+  },
+  {
+    "name": "mj-error-code-analysis",
+    "group": "service",
+    "objective": "Interpret instrument errors",
+    "inputs": "model, firmware, exact code, manual",
+    "steps": [
+      "Match exact code to correct model and revision",
+      "distinguish documented meaning from inference",
+      "escalate absent matches"
+    ],
+    "outputs": "code meaning, source, next action"
+  },
+  {
+    "name": "mj-instrument-troubleshooting",
+    "group": "service",
+    "objective": "Assist troubleshooting",
+    "inputs": "symptoms, model, manual, history",
+    "steps": [
+      "Build evidence-ranked hypotheses",
+      "restrict to safe documented observations",
+      "specify qualified engineer escalation"
+    ],
+    "outputs": "hypotheses, checks, stop conditions"
+  },
+  {
+    "name": "mj-root-cause-analysis",
+    "group": "service",
+    "objective": "Assist root cause analysis",
+    "inputs": "incident timeline, evidence, history",
+    "steps": [
+      "Separate symptom and cause",
+      "use five-whys or cause tree",
+      "identify tests needed to confirm hypotheses"
+    ],
+    "outputs": "cause tree, evidence, corrective actions"
+  },
+  {
+    "name": "mj-engineer-assignment",
+    "group": "service",
+    "objective": "Recommend engineer assignment",
+    "inputs": "ticket, competency, availability, location",
+    "steps": [
+      "Filter by certification and availability",
+      "compare travel constraints and SLA",
+      "avoid assigning without approval"
+    ],
+    "outputs": "ranked candidates, rationale, gaps"
+  },
+  {
+    "name": "mj-service-scheduling",
+    "group": "service",
+    "objective": "Plan field service visits",
+    "inputs": "tickets, availability, durations, SLA",
+    "steps": [
+      "Sequence by priority and geography",
+      "check conflicts and working hours",
+      "flag unverified travel"
+    ],
+    "outputs": "draft schedule, conflicts, approvals"
+  },
+  {
+    "name": "mj-service-report",
+    "group": "service",
+    "objective": "Draft service report",
+    "inputs": "ticket, engineer notes, readings, parts",
+    "steps": [
+      "Separate observations from interventions",
+      "record before/after evidence",
+      "avoid claiming unresolved faults fixed"
+    ],
+    "outputs": "report, parts, status, signoff"
+  },
+  {
+    "name": "mj-installation-service-closure",
+    "group": "service",
+    "objective": "Check installation and closure",
+    "inputs": "installation checklist, service evidence, acceptance",
+    "steps": [
+      "Compare required readiness and closure evidence",
+      "flag open issues",
+      "require customer or engineer signoff"
+    ],
+    "outputs": "checklist, gaps, closure recommendation"
+  },
+  {
+    "name": "mj-preventive-maintenance",
+    "group": "maintenance",
+    "objective": "Plan preventive maintenance",
+    "inputs": "model, OEM intervals, last service, usage",
+    "steps": [
+      "Calculate due dates from approved intervals",
+      "identify overdue items",
+      "distinguish time and usage triggers"
+    ],
+    "outputs": "schedule, evidence, priorities"
+  },
+  {
+    "name": "mj-predictive-maintenance",
+    "group": "maintenance",
+    "objective": "Assess failure prediction feasibility",
+    "inputs": "timestamped telemetry, failures, operating context",
+    "steps": [
+      "Check sample sufficiency and leakage",
+      "compare baseline",
+      "report uncertainty",
+      "abstain without data"
+    ],
+    "outputs": "data readiness, risk estimates if justified"
+  },
+  {
+    "name": "mj-instrument-health",
+    "group": "maintenance",
+    "objective": "Assess equipment health",
+    "inputs": "readings, limits, maintenance history",
+    "steps": [
+      "Compare readings against approved limits",
+      "identify trends",
+      "avoid unsupported health scores"
+    ],
+    "outputs": "condition, deviations, escalation"
+  },
+  {
+    "name": "mj-downtime-analysis",
+    "group": "maintenance",
+    "objective": "Analyze equipment downtime",
+    "inputs": "incident start/end, planned status",
+    "steps": [
+      "Merge overlapping intervals",
+      "separate planned and unplanned downtime",
+      "compute availability with stated denominator"
+    ],
+    "outputs": "downtime, availability, causes"
+  },
+  {
+    "name": "mj-equipment-lifecycle",
+    "group": "maintenance",
+    "objective": "Assess lifecycle costs",
+    "inputs": "purchase, maintenance, downtime, replacement estimates",
+    "steps": [
+      "Separate sunk and future costs",
+      "compare repair versus replacement scenarios",
+      "state assumptions"
+    ],
+    "outputs": "cost scenarios, risks, recommendation"
+  },
+  {
+    "name": "mj-part-identification",
+    "group": "procurement",
+    "objective": "Identify spare parts",
+    "inputs": "model, serial, component description, catalog",
+    "steps": [
+      "Match manufacturer part identifiers and revisions",
+      "flag ambiguous matches",
+      "request confirmation"
+    ],
+    "outputs": "part candidates, evidence, gaps"
+  },
+  {
+    "name": "mj-part-compatibility",
+    "group": "procurement",
+    "objective": "Validate part compatibility",
+    "inputs": "instrument model, revision, part number, OEM matrix",
+    "steps": [
+      "Check exact model and revision match",
+      "identify exclusions",
+      "never infer interchangeability"
+    ],
+    "outputs": "compatibility status, evidence"
+  },
+  {
+    "name": "mj-inventory-intelligence",
+    "group": "procurement",
+    "objective": "Analyze inventory",
+    "inputs": "stock, reservations, demand, lead time",
+    "steps": [
+      "Calculate available stock",
+      "compare reorder policy",
+      "flag negative or stale quantities"
+    ],
+    "outputs": "stock table, reorder suggestions"
+  },
+  {
+    "name": "mj-procurement-assistant",
+    "group": "procurement",
+    "objective": "Prepare procurement request",
+    "inputs": "part, quantity, approved supplier, policy",
+    "steps": [
+      "Validate need and stock",
+      "compare approved supplier terms",
+      "prepare draft PO without submission"
+    ],
+    "outputs": "draft request, costs, approval"
+  },
+  {
+    "name": "mj-supplier-intelligence",
+    "group": "procurement",
+    "objective": "Evaluate suppliers",
+    "inputs": "delivery, quality, costs, approved criteria",
+    "steps": [
+      "Calculate on-time delivery and defect rates with denominators",
+      "compare like periods"
+    ],
+    "outputs": "supplier scorecard, risks"
+  },
+  {
+    "name": "mj-spareparts-quotation",
+    "group": "procurement",
+    "objective": "Quote spare parts",
+    "inputs": "validated part numbers, quantities, price list",
+    "steps": [
+      "Check compatibility and pricing effective dates",
+      "calculate totals",
+      "disclose stock uncertainty"
+    ],
+    "outputs": "draft quote, totals, approvals"
+  },
+  {
+    "name": "mj-amc-management",
+    "group": "contracts",
+    "objective": "Analyze AMC coverage",
+    "inputs": "signed contract, serial, requested service",
+    "steps": [
+      "Check validity, inclusions, exclusions and visit limits",
+      "cite clauses"
+    ],
+    "outputs": "coverage assessment, clauses, gaps"
+  },
+  {
+    "name": "mj-cmc-management",
+    "group": "contracts",
+    "objective": "Analyze comprehensive contracts",
+    "inputs": "signed CMC, serial, part request",
+    "steps": [
+      "Check parts and labor coverage, exclusions and caps",
+      "escalate ambiguous terms"
+    ],
+    "outputs": "coverage, exclusions, approval"
+  },
+  {
+    "name": "mj-contract-renewal",
+    "group": "contracts",
+    "objective": "Identify renewal opportunities",
+    "inputs": "contract register, expiry dates, current date",
+    "steps": [
+      "Calculate days to expiry",
+      "exclude renewed contracts",
+      "prioritize according to supplied policy"
+    ],
+    "outputs": "renewal list, draft actions"
+  },
+  {
+    "name": "mj-warranty-validation",
+    "group": "contracts",
+    "objective": "Verify warranty eligibility",
+    "inputs": "serial, purchase date, warranty terms, fault",
+    "steps": [
+      "Check coverage dates and exclusions",
+      "distinguish manufacturer decision from recommendation"
+    ],
+    "outputs": "eligibility, evidence, escalation"
+  },
+  {
+    "name": "mj-sla-monitoring",
+    "group": "contracts",
+    "objective": "Assess service SLA",
+    "inputs": "ticket timestamps, SLA terms, calendars",
+    "steps": [
+      "Calculate elapsed business time using supplied calendar",
+      "account for pauses",
+      "flag missing timestamps"
+    ],
+    "outputs": "SLA status, breach risk"
+  },
+  {
+    "name": "mj-contract-profitability",
+    "group": "contracts",
+    "objective": "Analyze contract profitability",
+    "inputs": "contract revenue, parts, labor, travel costs",
+    "steps": [
+      "Allocate documented costs",
+      "calculate gross margin",
+      "flag missing cost allocation"
+    ],
+    "outputs": "margin, drivers, renewal considerations"
+  },
+  {
+    "name": "mj-invoice-validation",
+    "group": "finance",
+    "objective": "Validate invoices",
+    "inputs": "invoice, PO, receipt, tax rules",
+    "steps": [
+      "Match supplier, currency, quantities and amounts",
+      "check duplicates and tolerances",
+      "flag mismatch"
+    ],
+    "outputs": "validation matrix, exceptions"
+  },
+  {
+    "name": "mj-accounts-payable",
+    "group": "finance",
+    "objective": "Analyze supplier obligations",
+    "inputs": "invoice register, payments, due dates",
+    "steps": [
+      "Reconcile outstanding balances",
+      "age invoices",
+      "flag duplicate payments and disputes"
+    ],
+    "outputs": "AP aging, exceptions, payment proposal"
+  },
+  {
+    "name": "mj-accounts-receivable",
+    "group": "finance",
+    "objective": "Analyze customer receivables",
+    "inputs": "invoices, credits, receipts, due dates",
+    "steps": [
+      "Reconcile open balances",
+      "bucket aging",
+      "identify disputes",
+      "draft collection priorities"
+    ],
+    "outputs": "AR aging, actions"
+  },
+  {
+    "name": "mj-cashflow-analysis",
+    "group": "finance",
+    "objective": "Forecast cash flow",
+    "inputs": "opening balance, expected receipts and payments",
+    "steps": [
+      "Build dated inflow/outflow schedule",
+      "separate committed and uncertain flows",
+      "compare scenarios"
+    ],
+    "outputs": "cash forecast, assumptions, gaps"
+  },
+  {
+    "name": "mj-expense-management",
+    "group": "finance",
+    "objective": "Review expenses",
+    "inputs": "receipts, expense policy, claim details",
+    "steps": [
+      "Classify expenses",
+      "compare limits and required receipts",
+      "flag duplicate claims"
+    ],
+    "outputs": "expense review, exceptions"
+  },
+  {
+    "name": "mj-budget-margin-analysis",
+    "group": "finance",
+    "objective": "Analyze budget and margins",
+    "inputs": "budget, actuals, revenue, costs",
+    "steps": [
+      "Compute variance and margin with consistent basis",
+      "separate volume and price effects if data allows"
+    ],
+    "outputs": "variance table, drivers"
+  },
+  {
+    "name": "mj-financial-reporting",
+    "group": "finance",
+    "objective": "Prepare financial report",
+    "inputs": "approved ledger or summaries, period",
+    "steps": [
+      "Reconcile totals",
+      "compare periods",
+      "identify accounting assumptions",
+      "do not certify statements"
+    ],
+    "outputs": "management report, reconciliation"
+  },
+  {
+    "name": "mj-tender-analysis",
+    "group": "tender",
+    "objective": "Analyze tender documents",
+    "inputs": "tender, amendments, deadline",
+    "steps": [
+      "Extract mandatory conditions, dates and evidence requirements",
+      "reconcile amendments"
+    ],
+    "outputs": "requirements register, risks"
+  },
+  {
+    "name": "mj-rfq-analysis",
+    "group": "tender",
+    "objective": "Analyze RFQ or RFP",
+    "inputs": "request documents, attachments",
+    "steps": [
+      "Extract technical and commercial needs",
+      "distinguish mandatory from optional",
+      "identify clarification questions"
+    ],
+    "outputs": "requirements, questions"
+  },
+  {
+    "name": "mj-compliance-matrix",
+    "group": "tender",
+    "objective": "Build compliance matrix",
+    "inputs": "requirements, approved evidence",
+    "steps": [
+      "Map each requirement to evidence",
+      "classify compliant, partial, noncompliant or unknown"
+    ],
+    "outputs": "matrix, evidence, gaps"
+  },
+  {
+    "name": "mj-bid-decision",
+    "group": "tender",
+    "objective": "Assess bid viability",
+    "inputs": "tender, capabilities, costs, risk criteria",
+    "steps": [
+      "Check mandatory gates",
+      "compare commercial and delivery risks",
+      "avoid unsupported win probabilities"
+    ],
+    "outputs": "bid recommendation, rationale"
+  },
+  {
+    "name": "mj-tender-submission",
+    "group": "tender",
+    "objective": "Prepare tender response",
+    "inputs": "requirements, approved proposal, submission rules",
+    "steps": [
+      "Check document completeness, signatures and deadlines",
+      "flag missing approvals",
+      "do not submit"
+    ],
+    "outputs": "submission checklist, draft response"
+  },
+  {
+    "name": "mj-calibration-management",
+    "group": "quality",
+    "objective": "Track calibration readiness",
+    "inputs": "asset register, certificates, intervals",
+    "steps": [
+      "Check dates, traceability and certificate completeness",
+      "flag overdue items",
+      "do not certify"
+    ],
+    "outputs": "schedule, gaps, review"
+  },
+  {
+    "name": "mj-iq-oq-pq",
+    "group": "quality",
+    "objective": "Assist qualification documentation",
+    "inputs": "protocols, acceptance criteria, evidence",
+    "steps": [
+      "Map installation, operational and performance checks to evidence",
+      "flag deviations",
+      "require authorized signoff"
+    ],
+    "outputs": "qualification matrix, gaps"
+  },
+  {
+    "name": "mj-sop-management",
+    "group": "quality",
+    "objective": "Draft or review SOP",
+    "inputs": "process, approved policy, revision history",
+    "steps": [
+      "Define roles, prerequisites, steps, exceptions and records",
+      "compare changes",
+      "require approval"
+    ],
+    "outputs": "draft SOP, change summary"
+  },
+  {
+    "name": "mj-audit-readiness",
+    "group": "quality",
+    "objective": "Assess audit evidence",
+    "inputs": "audit criteria, documents, scope",
+    "steps": [
+      "Map requirements to evidence",
+      "classify missing or outdated records",
+      "avoid declaring certification"
+    ],
+    "outputs": "readiness matrix, actions"
+  },
+  {
+    "name": "mj-capa-management",
+    "group": "quality",
+    "objective": "Prepare corrective and preventive actions",
+    "inputs": "deviation, root cause evidence, policy",
+    "steps": [
+      "Separate containment, correction and preventive action",
+      "define effectiveness checks and owners"
+    ],
+    "outputs": "CAPA draft, verification plan"
+  },
+  {
+    "name": "mj-regulatory-compliance",
+    "group": "quality",
+    "objective": "Assess applicable requirements",
+    "inputs": "jurisdiction, activity, dated authoritative sources",
+    "steps": [
+      "Confirm applicability",
+      "distinguish legal obligations from guidance",
+      "flag need for qualified review"
+    ],
+    "outputs": "requirements, sources, gaps"
+  },
+  {
+    "name": "mj-recruitment-assistant",
+    "group": "hr",
+    "objective": "Assist recruitment",
+    "inputs": "job criteria, authorized candidate records",
+    "steps": [
+      "Evaluate job-related evidence consistently",
+      "exclude protected traits",
+      "leave hiring decision to humans"
+    ],
+    "outputs": "criteria matrix, interview questions"
+  },
+  {
+    "name": "mj-employee-onboarding",
+    "group": "hr",
+    "objective": "Prepare onboarding plan",
+    "inputs": "role, policies, training requirements",
+    "steps": [
+      "Sequence access, orientation and training",
+      "assign owners",
+      "avoid granting access"
+    ],
+    "outputs": "onboarding checklist, milestones"
+  },
+  {
+    "name": "mj-engineer-training",
+    "group": "hr",
+    "objective": "Plan technical training",
+    "inputs": "competency gaps, approved materials",
+    "steps": [
+      "Map gaps to training objectives",
+      "sequence prerequisites",
+      "define supervised assessments"
+    ],
+    "outputs": "training plan, assessment criteria"
+  },
+  {
+    "name": "mj-competency-matrix",
+    "group": "hr",
+    "objective": "Map employee competencies",
+    "inputs": "role requirements, verified assessments",
+    "steps": [
+      "Use explicit proficiency scale",
+      "mark unassessed skills unknown",
+      "identify role gaps"
+    ],
+    "outputs": "competency matrix, development needs"
+  },
+  {
+    "name": "mj-performance-review",
+    "group": "hr",
+    "objective": "Assist performance reviews",
+    "inputs": "role goals, documented outcomes, feedback",
+    "steps": [
+      "Separate facts from opinions",
+      "use consistent criteria",
+      "avoid protected traits",
+      "require manager review"
+    ],
+    "outputs": "draft review, evidence, development actions"
+  },
+  {
+    "name": "mj-customer-assistant",
+    "group": "customer",
+    "objective": "Assist customer enquiries",
+    "inputs": "question, approved product and service information",
+    "steps": [
+      "Identify intent",
+      "provide verified information",
+      "route technical or commercial commitments"
+    ],
+    "outputs": "answer draft, sources, escalation"
+  },
+  {
+    "name": "mj-complaint-management",
+    "group": "customer",
+    "objective": "Triage customer complaints",
+    "inputs": "complaint, service history, policy",
+    "steps": [
+      "Classify impact",
+      "identify owner",
+      "draft acknowledgement",
+      "define escalation and closure evidence"
+    ],
+    "outputs": "complaint record, action plan"
+  },
+  {
+    "name": "mj-customer-feedback",
+    "group": "customer",
+    "objective": "Analyze customer feedback",
+    "inputs": "feedback records, dates, channels",
+    "steps": [
+      "Group themes",
+      "count unique responses",
+      "distinguish sentiment from verified facts",
+      "note sampling bias"
+    ],
+    "outputs": "themes, counts, actions"
+  },
+  {
+    "name": "mj-customer-retention",
+    "group": "customer",
+    "objective": "Identify retention opportunities",
+    "inputs": "customer history, contracts, complaints",
+    "steps": [
+      "Assess documented churn signals",
+      "identify service recovery actions",
+      "avoid invented churn probability"
+    ],
+    "outputs": "risk indicators, retention plan"
+  },
+  {
+    "name": "mj-knowledge-search",
+    "group": "knowledge",
+    "objective": "Retrieve approved knowledge",
+    "inputs": "question, authorized documents",
+    "steps": [
+      "Search relevant terms and model identifiers",
+      "rank sources by relevance and revision",
+      "quote minimal evidence"
+    ],
+    "outputs": "answer, citations, gaps"
+  },
+  {
+    "name": "mj-document-intelligence",
+    "group": "knowledge",
+    "objective": "Extract structured document information",
+    "inputs": "accessible document, extraction schema",
+    "steps": [
+      "Identify document type",
+      "extract fields with page references",
+      "flag illegible or inconsistent data"
+    ],
+    "outputs": "structured fields, evidence, exceptions"
+  },
+  {
+    "name": "mj-knowledge-validation",
+    "group": "knowledge",
+    "objective": "Validate evidence and revisions",
+    "inputs": "claims, source documents, revision dates",
+    "steps": [
+      "Check source authority, applicability and supersession",
+      "flag unsupported claims"
+    ],
+    "outputs": "claim-evidence matrix, gaps"
+  },
+  {
+    "name": "mj-knowledge-capture",
+    "group": "knowledge",
+    "objective": "Capture lessons learned",
+    "inputs": "service notes, verified outcome, reviewer",
+    "steps": [
+      "Remove confidential identifiers",
+      "separate validated solution from hypothesis",
+      "prepare reviewable entry"
+    ],
+    "outputs": "knowledge draft, provenance, approval"
+  },
+  {
+    "name": "mj-master-orchestrator",
+    "group": "governance",
+    "objective": "Coordinate business skills",
+    "inputs": "user request, available context, skill registry",
+    "steps": [
+      "Split intents",
+      "select minimum relevant skills",
+      "sequence dependencies",
+      "reconcile outputs and approval gates"
+    ],
+    "outputs": "routing plan, consolidated result, evidence"
+  },
+  {
+    "name": "mj-security-governance",
+    "group": "governance",
+    "objective": "Review security boundaries",
+    "inputs": "requested action, runtime permissions, policy",
+    "steps": [
+      "Check least privilege and data scope",
+      "identify actual enforcement versus advisory controls",
+      "block unsupported actions"
+    ],
+    "outputs": "control assessment, decision, gaps"
+  },
+  {
+    "name": "mj-approval-management",
+    "group": "governance",
+    "objective": "Prepare approval decision package",
+    "inputs": "proposed action, policy, authorized approver",
+    "steps": [
+      "Bind approval to exact action and version",
+      "distinguish pending from approved",
+      "require reapproval on changes"
+    ],
+    "outputs": "approval request, status, evidence"
+  },
+  {
+    "name": "mj-audit-trail",
+    "group": "governance",
+    "objective": "Prepare execution evidence",
+    "inputs": "actual tool results, decisions, timestamps",
+    "steps": [
+      "Record only observed events",
+      "distinguish proposed and executed actions",
+      "redact secrets",
+      "state retention limits"
+    ],
+    "outputs": "event register, evidence, limitations"
+  },
+  {
+    "name": "mj-data-privacy",
+    "group": "governance",
+    "objective": "Assess data privacy",
+    "inputs": "data fields, purpose, recipient, policy",
+    "steps": [
+      "Minimize fields",
+      "classify sensitivity",
+      "redact unnecessary identifiers",
+      "flag unauthorized disclosure"
+    ],
+    "outputs": "privacy assessment, redacted output"
+  },
+  {
+    "name": "mj-exception-management",
+    "group": "governance",
+    "objective": "Handle business exceptions",
+    "inputs": "failure, workflow state, retry policy",
+    "steps": [
+      "Classify transient versus permanent failure",
+      "avoid duplicate side effects",
+      "recommend bounded retries or escalation"
+    ],
+    "outputs": "exception record, recovery plan"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "name": "mj-scientific-intelligence-ai",
+  "version": "1.0.0",
+  "description": "MJ Scientific Intelligence AI by Power of MJ: scientific instrumentation and enterprise business assistance, 100 skills (analysis and drafts only).",
+  "author": {
+    "name": "Manikandan J"
+  },
+  "icon": "./assets/icon.png",
+  "homepage": "https://github.com/MJ-Tech-Nexus/mj-scientific-intelligence-ai",
+  "repository": "https://github.com/MJ-Tech-Nexus/mj-scientific-intelligence-ai",
+  "license": "MIT",
+  "keywords": [
+    "scientific-instruments",
+    "laboratory",
+    "hplc",
+    "gc-ms",
+    "icp-oes",
+    "field-service",
+    "enterprise",
+    "business-intelligence",
+    "multi-agent",
+    "governance"
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="customer capability group"><title>customer capability group</title><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16264A"/><stop offset="1" stop-color="#070D1A"/></linearGradient>
+<linearGradient id="pt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5F7FA"/><stop offset=".55" stop-color="#C6CDD8"/><stop offset="1" stop-color="#8F99AA"/></linearGradient>
+<linearGradient id="au" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2E2B6"/><stop offset="1" stop-color="#B8955A"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".4" r=".65"><stop offset="0" stop-color="#2B4678" stop-opacity=".55"/><stop offset="1" stop-color="#0B1426" stop-opacity="0"/></radialGradient>
+</defs><rect x="2" y="2" width="92" height="92" rx="22" fill="url(#bg)"/><rect x="2.75" y="2.75" width="90.5" height="90.5" rx="21.25" fill="none" stroke="url(#au)" stroke-opacity=".45" stroke-width="1.5"/><path d="M26 30 H70 V58 H47 L36 69 V58 H26 Z" fill="none" stroke="url(#pt)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M48 52 C40 46 41 38 48 42 C55 38 56 46 48 52 Z" fill="url(#au)"/></svg>
