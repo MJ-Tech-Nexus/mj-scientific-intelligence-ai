@@ -23,6 +23,8 @@
   <a href="SKILL_CATALOG.md">Skill catalog</a>
 </p>
 
+<p align="center"><sub>If MJ Scientific Intelligence AI is useful to you, please consider <b>starring the repository</b>. It helps other instrumentation teams find it.</sub></p>
+
 ---
 
 ## Overview
@@ -37,7 +39,7 @@ Instrumentation businesses run on fragmented knowledge. Service history sits in 
 
 ## Enterprise value
 
-| | |
+| Benefit | What it delivers |
 |---|---|
 | **Faster response** | Classify, prioritize and summarize correspondence. Then draft replies, quotations and service reports from the evidence on hand. |
 | **Instrument expertise on demand** | Structured guidance for HPLC, GC, GC-MS, LC-MS, AAS and ICP-OES, with a strict equipment safety boundary. |
@@ -184,6 +186,12 @@ workflows/          business workflow playbooks
 references/         skill registry
 assets/             icon, banner, illustrations and group icons
 ```
+
+## Support the project
+
+- **Star the repository** if it saves you time. Stars help other laboratories and instrumentation teams discover it.
+- 💬 **Share feedback.** Open an [issue](https://github.com/MJ-Tech-Nexus/mj-scientific-intelligence-ai/issues/new/choose) to report a problem or request a skill.
+- 🤝 **Contribute.** See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

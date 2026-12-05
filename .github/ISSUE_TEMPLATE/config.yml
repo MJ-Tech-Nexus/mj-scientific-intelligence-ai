@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Installation guide
+    url: https://github.com/MJ-Tech-Nexus/mj-scientific-intelligence-ai/blob/main/INSTALLATION.md
+    about: Check the verified installation steps first.
